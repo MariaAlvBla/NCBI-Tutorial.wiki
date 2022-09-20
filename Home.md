@@ -30,10 +30,10 @@ To facilitate the sharing of data we have created two tutorials:
 ## Associated institutions: ##
 <br />
 
-[<img src=".\First time upload images\logo MiCoDa empty.png" width=30% height=30%/>](https://micoda.idiv.de/)
+[[/First time upload images/logo MiCoDa empty.png]]
 <br />
 
-MiCoDa: the Microbial Community Database
+[MiCoDa: the Microbial Community Database](https://micoda.idiv.de/)
 
 <br />
 
