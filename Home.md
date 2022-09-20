@@ -9,12 +9,16 @@ Its purpose is:
 <br />
 
 1. Facilitating the proper deposition and archiving of 16S rRNA gene amplicon data and metadata in the National Center for Biotechnology Information (NCBI)'s Sequence Read Archives (SRA)
+
 2. The generation of local microbiome databases for local and global reuse 
 
 <br />
 
 To facilitate the sharing of data we have created two tutorials: 
+<br />
+
 * [To submit sequence data the data to the NCBI Portal](https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Submitting%20data%20to%20NCBI.md)
+
 * [To generate compatible metadata tables, when sequence data has already been archived in NCBI but will be included in the local database](https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Sharing%20already%20uploaded%20data). 
 
 <br />
@@ -30,17 +34,17 @@ To facilitate the sharing of data we have created two tutorials:
 ## Associated institutions: ##
 <br />
 
-[[/First time upload images/logo MiCoDa empty.png]]
+<img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/First%20time%20upload%20images/logo%20MiCoDa%20empty.png" height="30%" width="30%">
 <br />
 
 [MiCoDa: the Microbial Community Database](https://micoda.idiv.de/)
 
 <br />
 
-[<img src=".\First time upload images\iDivLogo-short.png" width=30% height=30%/>](https://www.idiv.de/en)
+<img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/First%20time%20upload%20images/iDivLogo-short.png" width=30% height=30%/>
 <br/>
 
-German Centre for Integrative Biodiversity Research (iDiv) Halle-Jena-Leipzig
+[German Centre for Integrative Biodiversity Research (iDiv) Halle-Jena-Leipzig](https://www.idiv.de/en)
 <br />
 
 <br/>
