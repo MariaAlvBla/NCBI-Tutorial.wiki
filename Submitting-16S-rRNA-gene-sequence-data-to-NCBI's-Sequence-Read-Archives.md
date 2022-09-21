@@ -52,7 +52,7 @@ To register to NCBI follow the next steps:
 <br />
 
 ____
-2. A menu with several lo Login options will be displayed. You can choose whichever you prefer for setting your account.
+2. A menu with several lo Login options will be displayed. You can choose whichever you prefer for setting up your account.
 <br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/First%20time%20upload%20images/login-options.png">
 <br />
@@ -127,7 +127,7 @@ You may get *Error* or *Warning* messages when saving your progress. Error messa
 <br />
 <br />
 
-Here, the data archiver will be asked to include professional information. We recommend using you institutional **e-mail** and writting the information of the **institution** you work for.
+Here, the data archiver will be asked to include professional information. We recommend using you institutional **e-mail** and writing the information of the **institution** you work for.
 
 <br />
 
@@ -174,14 +174,13 @@ In the **Public description** provide information that best describes your resea
 
 >#### Step 4. BioSample type<a name="biotype"></a>
 <br />
-In this step, you will select a **Package** that best fits the nature of your Biosample. According to your selected package the Submission Portal will supply you with a customized **attribute table** for the [next step](#bioattributes) that best describes the context of your BioSamples.
+In this step, you will select a **Package** that best fits the nature of your Biosample. According to your selected package, the Submission Portal will supply you with a customized **attribute table** for the [next step](#bioattributes) that best describes the context of your BioSamples.
 
 Select the package ***MIMARKS Survey related***. In the displayed drop-down menu, select the sample type that better describes your sample.
 
 <br />
 
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/First%20time%20upload%20images/biosample-type-section.png" width=70% height=70%>
-<br />
 <br />
 <br />
 
@@ -216,7 +215,7 @@ After filling out values for attributes provided in the template, your individua
 
 **Solution**
 
-Make sure the combined value of all attributes is unique for each Biological sample. Note that **sample name**, **sample title**, and **description** are not included in this check for uniqueness of the sample's attributes. If this problem arises because of biological replicates, please add a replicate column to the sheet and record the replicate numbers to differentiate them.
+Make sure the combined value of all attributes is unique for each Biological sample. Note that **sample name**, **sample title**, and **description** are not included in this check for the uniqueness of the sample's attributes. If this problem arises because of biological replicates, please add a replicate column to the sheet and record the replicate numbers to differentiate them.
 
 <br />
 
@@ -234,7 +233,8 @@ Less often, this error may arise if you are attempting to deposit sequences that
 If you want to include an existing BioSample in the new BioProject, go back to the [General Info tab](#general) and select *Yes* to the question *Did you already register BioSamples for this data set?*. The SRA Submission Wizard will then skip the BioSample type and attributes steps.
 <br />
 
-If you are using the **SRA_metadata_Datathon.xlsx**, in the [SRA metadata step](#metadata), you need to change the name of the first column from **sample_name** to **biosample_accession**. Then you can add the existing BioSample's accession numbers **(SAMN#)** to link the new sequence files to the already existing BioSamples; and to include them in the new BioProject. 
+If you are using the **SRA_metadata_Datathon.xlsx**, in the [SRA metadata step](#metadata), you need to change the name of the first column from **sample_name** to **biosample_accession**. Then you can add the existing BioSample's accession numbers **(SAMN#)** to link the new sequence files to the already existing BioSamples, and to include them in the new BioProject. 
+<br />
 <br />
 
 To find the accession numbers of Biosamples you already registered go to the [Submission Portal](#accessingsra) and follow the next steps: 
@@ -295,7 +295,6 @@ When submitting new BioSamples, during the [BioSample attributes step](#bioattri
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/First%20time%20upload%20images/experiment-display-long.png">
 <br />
 <br />
-<br />
 
 >#### Step 7. Files <a name="files"></a>
 <br />
@@ -308,11 +307,11 @@ In this step, you will upload the files listed in the **SRA Metadata excel file*
 <br />
 <br />
 
-We recommend you use the ***Web browser upload via HTTP or Aspera Connect plugin*** option to upload the files, unless you have more than 10 GB of data or more than 300 files to upload at once.
+We recommend you use the ***Web browser upload via HTTP or Aspera Connect plugin*** option to upload the files unless you have more than 10 GB of data or more than 300 files to upload at once.
 
 We recommend you select ***Autofinish submission*** once the files have been successfully uploaded. Take into consideration that depending on the size and number of files,  uploading may take from several minutes to a few hours. 
 
-Don’t forget to press ***Continue*** to save your progress. Otherwise you have to upload the files again.
+Don’t forget to press ***Continue*** to save your progress. Otherwise, you have to upload the files again.
 <br />
 <br />
 
@@ -345,7 +344,7 @@ The program does not find all files listed in the SRA Metadata table in your sub
 
 **Solution**
 
-Upload files that are reported missing. Also, check that filenames listed in your metadata table, and make sure that the file extensions (.fq, .fastq, .sff, etc.) exactly match those of the files you want to upload. In the latter case, go back to the [SRA Metadata tab](#metadata), delete your metadata file and upload a new one with the correct filenames. Click ***Continue***. 
+Upload files that are reported missing. Also, check that the filenames are listed in your metadata table, and make sure that the file extensions (.fq, .fastq, .sff, etc.) exactly match those of the files you want to upload. In the latter case, go back to the [SRA Metadata tab](#metadata), delete your metadata file and upload a new one with the correct filenames. Click ***Continue***. 
 
 <br />
 
@@ -380,6 +379,7 @@ Click ***Submit*** when you are sure everything is correct. After submitting, fu
 If, on the other hand, you want to delete the whole submission click ***Delete submission***. This is the last chance to delete the submission without emailing NCBI’s service desk.
 <br />
 <br />
+<br />
 	
 >## Accessing an unfinished submission <a name="unfinished"></a>
 <br />
@@ -390,11 +390,9 @@ To access an unfinished submission follow the next steps:
 ---
 1. While logged in, go to [**NCBI's homepage**](https://external.ink?to=https://www.ncbi.nlm.nih.gov/).
 <br />
-<br />
 
 ____
 2. Click ***Submit***
-<br />
 <br />
 
 ____
@@ -450,7 +448,6 @@ Once the Project has been accepted, when someone searches for your project, the 
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/First%20time%20upload%20images/seach-prj.png">
 <br />
 <br />
-<br />
 
 >#### Public display and searchable elements of a BioSample<a name="publicbiosample"></a>
 <br />
@@ -459,7 +456,7 @@ Once the Project has been accepted, when someone searches for your project, the 
 <br />
 
 The **BioSample (SAMN#)** is the identifier of specific Biosamples.
-Clicking on ***Retrieve all samples from this project*** allows you to see all the other BioSamples associated to the BioProject.
+Clicking on ***Retrieve all samples from this project*** allows you to see all the other BioSamples associated with the BioProject.
 <br />
 <br />
 
@@ -492,11 +489,9 @@ Follow the next steps:
 ____
 1. While being logged in, go to [**NCBI's homepage**](https://external.ink?to=https://www.ncbi.nlm.nih.gov/).
 <br />
-<br />
 
 ____
 2. Click ***Submit***
-<br />
 <br />
 
 ____
@@ -507,7 +502,7 @@ ____
 <br />
 
 ____
-4. Select the **BioProject (PRJNA#)** you want to update. You can also filter it by BioSamples at the ***BioSample tab*** or by Experiments at the ***SRA tab***. With these other filtering options the data shown by the Data Manager actually can't be edited. 
+4. Select the **BioProject (PRJNA#)** you want to update. You can also filter it by BioSamples at the ***BioSample tab*** or by Experiments at the ***SRA tab***. With these other filtering options, the data shown by the Data Manager actually can't be edited. 
 <br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/First%20time%20upload%20images/click-manage-data.png" width=80% height=80%>
 <br />
@@ -530,11 +525,12 @@ The BioProject’s managing page allows you to:
 
 If you want to add more data to an existing BioProject or Biosample, [create a new SRA submission](#accessingsra) and enter the accession number of the BioProject **(PRJNA#)** or the Biosample **(SAMN#)** when asked. This will ensure that the new data is linked to the existing BioProject.
 
-If you want to change the attributes or withdraw a BioProject or BioSample that has already been submitted and not necessarily accepted, you have to conact bioprojecthelp@ncbi.nlm.nih.gov or biosamplehelp@ncbi.nlm.nih.gov for assistance in updating your BioProject or BioSample submission respectively.
+If you want to change the attributes or withdraw a BioProject or BioSample that has already been submitted and not necessarily accepted, you have to contact bioprojecthelp@ncbi.nlm.nih.gov or biosamplehelp@ncbi.nlm.nih.gov for assistance in updating your BioProject or BioSample submission respectively.
 
 A Submission represents a discrete act of depositing data (a transaction). The submission has a temporary non-public ID as a **SUB#**. You cannot add more data to a completed submission. To update a submission, contact sra@ncbi.nlm.nih.gov.
 
 After the **Run** is fully loaded, neither its files can be replaced, nor filenames can be changed. You will have to submit new files in a separate submission using [existing BioProject and BioSample accessions](#general) and request withdrawal of the **Run** containing the old files.
+<br />
 <br />
 <br />
 
@@ -551,10 +547,9 @@ As we have seen, NCBI supports the inclusion of exhaustive metadata when uploadi
 ____
 1. Access [**EMBL-EBI's homepage**](https://external.ink?to=https://www.ebi.ac.uk/)
 <br />
-<br />
 
 ____
-2. Write the accession code of the BioProject, BioSample or SRA you are interested in, and click ***Search***.
+2. Write the accession code of the BioProject, BioSample, or SRA you are interested in, and click ***Search***.
 <br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/First%20time%20upload%20images/european-portal-search.png">
 <br />
@@ -562,7 +557,6 @@ ____
 
 ____
 3. Scroll down and select the entry corresponding to the accession number you were looking for.
-<br />
 <br />
 
 ____
