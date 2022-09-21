@@ -6,6 +6,7 @@ Once data is archived, NCBI's SRA creates a summary metadata table of the sample
 For the Datathon, we have created a custom table with fixed nomenclatures for categories that are essential for large scale analysis. Following this standard nomenclature facilitates the sharing and combining of data by researchers. *This tutorial will guide users on how to access and transform existing NCBI SRA metadata tables to this standard nomenclature.
 <br />
 <br />
+<br />
 
 >## Table of contents
 <br />
