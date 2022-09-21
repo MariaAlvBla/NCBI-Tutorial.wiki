@@ -48,17 +48,16 @@ To register to NCBI follow the next steps:
 1. [**Access NCBI's homepage**](https://external.ink?to=https://www.ncbi.nlm.nih.gov/) and click ***Log in***.
 <br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/First%20time%20upload%20images/home-login.png">
-
+<br />
 <br />
 
 ____
 2. A menu with several lo Login options will be displayed. You can choose whichever you prefer for setting your account.
 <br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/First%20time%20upload%20images/login-options.png">
-
-
 <br />
-
+<br />
+<br />
 
 >## Accessing the Sequence Read Archive (SRA) <a name="accessingsra"></a>
 <br />
