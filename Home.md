@@ -19,9 +19,9 @@ Its purpose is:
 To facilitate the sharing of data we have created two tutorials: 
 <br />
 
-* [To submit sequence data the data to the NCBI Portal](https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Submitting%20data%20to%20NCBI.md)
+* [To generate compatible metadata tables, when sequence data has already been archived in NCBI but will be included in the local database](https://github.com/MariaAlvBla/NCBI-Tutorial/wiki/Sharing-data-that-has-already-been-uploaded-to-NCBI's-SRA).
 
-* [To generate compatible metadata tables, when sequence data has already been archived in NCBI but will be included in the local database](https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Sharing%20already%20uploaded%20data). 
+* [To submit sequence data the data to the NCBI Portal](https://github.com/MariaAlvBla/NCBI-Tutorial/wiki/Submitting-16S-rRNA-gene-sequence-data-to-NCBI's-Sequence-Read-Archives) 
 
 <br />
 
