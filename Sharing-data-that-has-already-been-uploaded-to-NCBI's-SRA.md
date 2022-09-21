@@ -37,7 +37,7 @@ To find the public display of the genetic data of your **BioProject** follow the
 ____
 1. [**Access NCBI's homepage**](https://external.ink?to=https://www.ncbi.nlm.nih.gov/) and write the **accession code** of the BioProject **(PRJNA#)** you are looking for.
 <br />
-<img src=".\Sharing already uploaded data images\search-accession.png">
+<img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Sharing%20already%20uploaded%20data%20images/search-accession.png">
 <br />
 <br />
 
@@ -69,7 +69,6 @@ To find the public display of the genetic data of your **BioProject** follow the
 ____
 1. While being logged in, go to [**NCBI's homepage**](https://external.ink?to=https://www.ncbi.nlm.nih.gov/).
 <br />
-<br />
 
 ____
 2. Click ***Submit***
@@ -100,6 +99,7 @@ ____
 <br />
 
 Jump to [**Downloading the BioProject's summary table**](#summary)
+<br />
 <br />
 <br />
 
@@ -137,6 +137,7 @@ Alternatively you can download specific **Runs** by checking on the boxes corres
 <br />
 
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Sharing%20already%20uploaded%20data%20images/download-some-metadata.png" width=90% height=90%>
+<br />
 <br />
 <br />
 
