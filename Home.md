@@ -32,9 +32,11 @@ To facilitate the sharing of data we have created two tutorials:
 <br />
 
 ## Associated institutions: ##
+
 <br />
 
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/First%20time%20upload%20images/logo%20MiCoDa%20empty.png" height="30%" width="30%">
+<br />
 <br />
 
 [MiCoDa: the Microbial Community Database](https://micoda.idiv.de/)
@@ -42,14 +44,12 @@ To facilitate the sharing of data we have created two tutorials:
 <br />
 
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/First%20time%20upload%20images/iDivLogo-short.png" width=30% height=30%/>
-<br/>
+<br />
+<br />
 
 [German Centre for Integrative Biodiversity Research (iDiv) Halle-Jena-Leipzig](https://www.idiv.de/en)
 <br />
+<br />
+<img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/First%20time%20upload%20images/ufz_logo.png" width=40% height=40%/>
 
-<br/>
-
-[<img src=".\First time upload images\ufz_logo.png" width=35% height=35%/>](https://www.ufz.de/)
-<br/>
-
-Helmholtz Centre for Environmental Research-Leipzig
+[Helmholtz Centre for Environmental Research-Leipzig](https://www.ufz.de/)
