@@ -158,7 +158,7 @@ Depending on your answers at this step, the next steps would follow one of these
 <br />
 
 The default **release date** is **Release immediately following processing**, but you can select a specific date for releasing your data. If you don’t know the exact data you can change it even after having finished the submission by clicking on the [***Manage tab*** at the Submission Portal](#changing).
-
+<br />
 <br />
 
 >#### Step 3. Project (BioProject) information<a name="bioproject"></a>
@@ -169,7 +169,7 @@ The default **release date** is **Release immediately following processing**, bu
 <br />
 
 In the **Public description** provide information that best describes your research, which will become the description of your BioProject. If you have an **abstract** or research summary of your research project, you should add it here. Also, we recommend that at **URL** you add the DOI link to any publication of yours that is related to this data. 
-
+<br />
 <br />
 
 >#### Step 4. BioSample type<a name="biotype"></a>
@@ -181,6 +181,7 @@ Select the package ***MIMARKS Survey related***. In the displayed drop-down menu
 <br />
 
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/First%20time%20upload%20images/biosample-type-section.png" width=70% height=70%>
+<br />
 <br />
 <br />
 
@@ -287,11 +288,13 @@ _Note: most often, all samples within a project will be sequenced using the same
 <br />
 When submitting new BioSamples, during the [BioSample attributes step](#bioattributes), a specific name for each sample is assigned in the **sample_name** column of the **MIMARKS.survey.soil.5.0_Dathaton.xlsx** file. In the SRA Metadata step, in the **SRA_metadata_Dathaton.xlsx** spreadsheet, the **sample_name** must match that given to the new BioSample, to correctly link the sequence data to the metadata.
 <br />
+<br />
 
 >##### Explanation of the elements of a public display for each Sample in the SRA<a name="elementssra"></a>
 <br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/First%20time%20upload%20images/experiment-display-long.png">
-
+<br />
+<br />
 <br />
 
 >#### Step 7. Files <a name="files"></a>
@@ -310,7 +313,7 @@ We recommend you use the ***Web browser upload via HTTP or Aspera Connect plugin
 We recommend you select ***Autofinish submission*** once the files have been successfully uploaded. Take into consideration that depending on the size and number of files,  uploading may take from several minutes to a few hours. 
 
 Don’t forget to press ***Continue*** to save your progress. Otherwise you have to upload the files again.
-
+<br />
 <br />
 
 >##### Possible Errors or Warnings at this step <a name="errors2"></a>
@@ -358,9 +361,8 @@ This Error occurs either because you have corrupt files on your side or the file
 **Solution**
 	
 Re-upload the files that were reported corrupt. For this, click the Fix button and follow the instructions. The filenames must be the same. Before re-uploading,  check the files for integrity on your side. If the gzip utility reported an error,  find and upload an uncorrupted version of this file before proceeding. If the file is OK, you can re-upload it.
-
 <br />
-
+<br />
 	
 >#### Step 8. Review and Submit <a name="review"></a>
 <br />
@@ -376,7 +378,7 @@ During this step, you can review your submission's summary and make sure that ev
 Click ***Submit*** when you are sure everything is correct. After submitting, future changes to the BioProject are limited or can only be achieved by contacting NCBI's service desk.
 	
 If, on the other hand, you want to delete the whole submission click ***Delete submission***. This is the last chance to delete the submission without emailing NCBI’s service desk.
-
+<br />
 <br />
 	
 >## Accessing an unfinished submission <a name="unfinished"></a>
@@ -427,7 +429,7 @@ If your submission was successfully registered, you will receive the following e
 <br />
 
 The project number you have been given **(PRJ#)** is permanent and unique,  but it will not appear to other users until NCBI's staff has fully processed it. We kindly ask you to provide the project number for the **Dathaton's database**.
-
+<br />
 <br />
 
 >### The Project has been accepted<a name="accepted"></a>
@@ -458,7 +460,7 @@ Once the Project has been accepted, when someone searches for your project, the 
 
 The **BioSample (SAMN#)** is the identifier of specific Biosamples.
 Clicking on ***Retrieve all samples from this project*** allows you to see all the other BioSamples associated to the BioProject.
-
+<br />
 <br />
 
 >### Public display and searchable elements of a SRA Experiment<a name="publicsra"></a>
@@ -478,7 +480,7 @@ The marked elements are:
 - **Sample (SRS#)**: identifier of a sample of sequence data.
 
 - **Run (SRR#)**: identifier of the data file(s) derived from sequencing a library described by the associated Experiment.
-
+<br />
 <br />
 
 >## Changing a submission<a name="changing"></a>
@@ -533,7 +535,7 @@ If you want to change the attributes or withdraw a BioProject or BioSample that 
 A Submission represents a discrete act of depositing data (a transaction). The submission has a temporary non-public ID as a **SUB#**. You cannot add more data to a completed submission. To update a submission, contact sra@ncbi.nlm.nih.gov.
 
 After the **Run** is fully loaded, neither its files can be replaced, nor filenames can be changed. You will have to submit new files in a separate submission using [existing BioProject and BioSample accessions](#general) and request withdrawal of the **Run** containing the old files.
-
+<br />
 <br />
 
 >## Downloading data<a name="downloading"></a>	
@@ -574,7 +576,7 @@ ____
 5. Click ***Download All*** if you want to dowload all the **Experiments (SRR)** under this accession number. If you want to dowload only specific Experiments, select the corresponding check-boxes and click ***Download selected files***
 <br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/First%20time%20upload%20images/ebi-download-scroll.png">
-
+<br />
 <br />
 	
 >### Downloading data corresponding to several accession numbers<a name="downloadingmore"></a>
