@@ -2,7 +2,8 @@
 <br />
 
 This instructive provides step-to-step instructions to deposit 16S rRNA gene amplicon sequence data.
-
+<br />
+<br />
 <br />
 
 >## Table of contents
@@ -36,6 +37,8 @@ This instructive provides step-to-step instructions to deposit 16S rRNA gene amp
 7. [Downloading data](#downloading)
 	1. [Downloading data corresponding to one accession number](#downloadingone#)
 	2. [Downloading data corresponding to several accession numbers](#downloadingmore)
+<br />
+<br />
 <br />
 
 >## Registering to NCBI <a name="registering"></a>
