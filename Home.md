@@ -1,3 +1,5 @@
+<br />
+
 # Datathon: a data archiving for equitability in microbial ecology #
 <br />
 
@@ -53,3 +55,5 @@ To facilitate the sharing of data we have created two tutorials:
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/First%20time%20upload%20images/ufz_logo.png" width=40% height=40%/>
 
 [Helmholtz Centre for Environmental Research-Leipzig](https://www.ufz.de/)
+
+<br />
