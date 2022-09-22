@@ -1,6 +1,6 @@
 <br />
 
-Once data is archived, NCBI's SRA creates a summary table of the sample's metadata (e.g., the sample's geographic location and sample type) and technical metadata (e.g., the sequencer used) for all samples in that BioProject or BioSample. As there are no standard nomenclatures for many of these fields, integrating metadata from different projects is difficult. For example, the word amplicon can be written as *amplicon*, *Amplicon* or *AMPLICON*, and this creates a problem when combining  several projects where the meaning of these values is identical, but they are named differently, hindering the large scale analysis of genetic data.
+Once data is archived, NCBI's SRA creates a summary table of the sample's metadata (e.g., the sample's geographic location and sample type) and technical metadata (e.g., the sequencer used) for all samples in that BioProject or BioSample. As there are no standard nomenclatures for many of these fields, integrating metadata from different projects is difficult. For example, the word amplicon can be written as *amplicon*, *Amplicon* or *AMPLICON*, and this creates a problem when combining several projects where the meaning of these values is identical, but they are named differently, hindering the large scale analysis of genetic data.
 
 For the Datathon, we have created a custom table with fixed nomenclatures for categories that are essential for large-scale analysis. Following this standard nomenclature facilitates the sharing and combining of data by researchers. *This tutorial will guide users on how to access and transform existing NCBI SRA metadata tables to this standard nomenclature.
 <br />
@@ -10,7 +10,7 @@ For the Datathon, we have created a custom table with fixed nomenclatures for ca
 >## Table of contents
 <br />
 
-1. [Accessing the metadata associated to a BioProject](#accessing)
+1. [Accessing the metadata associated with a BioProject](#accessing)
 	1. [By searching the accession code](#searching)
 	2. [By tracking it in "my submissions"](#tracking)
 2. [Downloading the summary table of a BioProject or a BioSample](#summary)
@@ -20,19 +20,19 @@ For the Datathon, we have created a custom table with fixed nomenclatures for ca
 <br />
 <br />
   
->## Accessing the metadata associated to a BioProject <a name="accessing"></a>
+>## Accessing the metadata associated with a BioProject <a name="accessing"></a>
 <br />
 
 To access the genetic data of either an entire **BioProject** or a specific **BioSample within a BioProject**, one must access the BioProject containing the data first. From the BioProject, one can choose to access all the **Experiments** of either the BioProject or the BioSample, this will be further explained below ([**jump to downloading the summary table**](#summary)).
 
-Accessing the data associated to a **BioProject** can be achieved in two ways: 1) if you [**remember the accession code**](#searching) and 2) if you [**don't remember it**](#tracking). Please select the option that better suits your case. 
+Accessing the data associated with a **BioProject** can be achieved in two ways: 1) if you [**remember the accession code**](#searching) and 2) if you [**don't remember it**](#tracking). Please select the option that better suits your case. 
 <br />
 <br />
 
 >### By searching the accession code <a name="searching"></a>
 <br />
 
-To find the public display of the genetic data of your **BioProject** follow the next steps:
+To find the public display of the genetic data of your **BioProject**, follow the next steps:
 <br />
 <br />
 
@@ -64,7 +64,7 @@ Jump to [**Downloading the BioProject's summary table**](#summary).
 >### By tracking it in "my submissions" <a name="tracking"></a>
 <br />
 
-To find the public display of the genetic data of your **BioProject** follow the next steps:
+To find the public display of the genetic data of your **BioProject**, follow the next steps:
 <br />
 <br />
 
@@ -112,7 +112,7 @@ Follow these steps to access and download the summary table of the attribute and
 <br />
 <br />
 ____
-1. Click at the name of any of the **Experiments** displayed after having accessed the **SRA Experiments** in the previous section.
+1. Click on the name of any of the **Experiments** displayed after having accessed the **SRA Experiments** in the previous section.
 <br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Sharing%20already%20uploaded%20data%20images/click-experiment.png">
 <br />
@@ -127,14 +127,14 @@ ____
 
 ____
 3. To download all the runs contained in the BioProject or BioSample, click on ***Metadata*** 
-at the the **Total** option.
+at the **Total** option.
 <br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Sharing%20already%20uploaded%20data%20images/download-all-metadata.png" width=90% height=90%>
 <br />
 <br />
 
 ____
-Alternatively you can download specific **Runs** by checking on the boxes corresponding to the runs you want to download, and clicking on ***Metadata*** at the the **Selected** option.
+Alternatively, you can download specific **Runs** by checking on the boxes corresponding to the runs you want to download, and clicking on ***Metadata*** at the **Selected** option.
 <br />
 <br />
 
@@ -146,18 +146,18 @@ Alternatively you can download specific **Runs** by checking on the boxes corres
 >## Transfering metadata to the Datathon's customized table <a name="transfering"></a>
 <br />
 
-After having download NCBI's summary table, it must be opened with [specific settings](#summary) to display it's information correctly. After having opened it, some of it's data needs to be [transfered to a customized table](#filling) created for the Datathon, to ensure that all shared data has a consistent format. 
+After having download NCBI's summary table, it must be opened with [specific settings](#summary) to display its information correctly. After having opened it, some of its data needs to be [transfered to a customized table](#filling) created for the Datathon, to ensure that all shared data has a consistent format. 
 
 <br />
 
 >### Opening NCBI's summary table <a name="opening">
 <br />
 
-If you followed the steps in the [previous section](#summary), you will now have a text file (.txt) with the name **SraRunTable**. Instead of opening it with a text procesor, open it with software such as  **Open Office Calc**, or **Excel**.
+If you followed the steps in the [previous section](#summary), you will now have a text file (.txt) with the name **SraRunTable**. Instead of opening it with a text processor, open it with software such as  **Open Office Calc**, or **Excel**.
 
 When using **Open Office Calc** you need to check the settings of the **Separator Options** to avoid the shifting of the column's values.
 
-In the following picture the settings are wrong and the columns that had values with spaces on them have been separated and shifted to the right. Instead of *University of Copenhagen* in one cell it has been splitted between three columns:
+In the following picture, the settings are wrong and the columns that had values with spaces on them have been separated and shifted to the right. Instead of *University of Copenhagen* in one cell, it has been split into three columns:
 <br />
 <br />
 
@@ -165,7 +165,7 @@ In the following picture the settings are wrong and the columns that had values 
 <br />
 <br />
 
-After you corrected the separation options, which will depend on the import's lenguage, the columns with values that had spaces on them shouldn't be separated anymore. In our example, now the university's full name is in one cell.
+After you corrected the separation options, which will depend on the import's language, the columns with values that had spaces on them shouldn't be separated anymore. In our example, now the university's full name is in one cell.
 <br />
 <br />
 
@@ -183,4 +183,4 @@ Now you can download and open the following custom table:
 [**Metadata_table_Datathon.xlsx**](https://external.ink?to=https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Datathon%20tables/)
 
 <br />
-This table includes the names of selected columns from NCBI's summary table. Please transfer only the information from these selected columns; and contact the MICODA team if you would like to add more columns to the file. Makes sure you have carefully read the instructions provided in the table before filling in the data, and keep in mind that some of the columns have drop-down menus.
+This table includes the names of selected columns from NCBI's summary table. Please transfer only the information from these selected columns, and contact the MICODA team if you would like to add more columns to the file. Makes sure you have carefully read the instructions provided in the table before filling in the data, and keep in mind that some of the columns have drop-down menus.
