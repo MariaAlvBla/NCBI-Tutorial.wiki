@@ -15,7 +15,9 @@ For the Datathon, we have created a custom table with fixed nomenclatures for ca
 	1. [By searching the accession code](#searching)
 	2. [By tracking it in "my submissions"](#tracking)
 2. [Downloading the summary table of a BioProject or a BioSample](#summary)
-3. [Filling in the Datathon's customized excel table](#filling)
+3. [Transfering metadata to the Datathon's customized table](#transfering)
+	1. [Opening NCBI's summary table](#opening)
+	2. [Filling in the customized table](#filling)
 <br />
 <br />
   
@@ -154,3 +156,24 @@ In the following picture the settings are wrong and the columns that had values 
 <br />
 
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Sharing%20already%20uploaded%20data%20images/wrong-setting.png" width=90% height=90%>
+
+After you corrected the separation options, which will depend on the import's lenguage, the columns with values that had spaces on them shouldn't be separated anymore. In our example, now the university's full name is in one cell.
+
+<br />
+
+<img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Sharing%20already%20uploaded%20data%20images/right-setting.png" width=90% height=90%>
+
+
+<br />
+
+
+>### Filling in the customized table <a name="filling"></a>
+<br />
+Now you can download and open the following custom table:
+<br />
+<br />
+
+[**Metadata_table_Datathon.xlsx**](https://external.ink?to=https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Datathon%20tables/)
+
+<br />
+This table includes the names of selected columns from NCBI's summary table. Please transfer only the information from these selected columns; and contact the MICODA team if you would like to add more columns to the file. Makes sure you have carefully read the instructions provided in the table before filling in the data, and keep in mind that some of the columns have drop-down menus.
