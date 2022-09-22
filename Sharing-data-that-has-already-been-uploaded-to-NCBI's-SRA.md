@@ -162,7 +162,7 @@ In the following picture the settings are wrong and the columns that had values 
 <br />
 <br />
 
-<img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Sharing%20already%20uploaded%20data%20images/wrong-setting.png" width=80% height=80%>
+<img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Sharing%20already%20uploaded%20data%20images/wrong-setting.png" width=85% height=85%>
 <br />
 <br />
 
