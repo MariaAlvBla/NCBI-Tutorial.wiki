@@ -162,14 +162,16 @@ In the following picture the settings are wrong and the columns that had values 
 <br />
 <br />
 
-<img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Sharing%20already%20uploaded%20data%20images/wrong-setting.png" width=70% height=70%>
+<img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Sharing%20already%20uploaded%20data%20images/wrong-setting.png" width=80% height=80%>
 <br />
 <br />
 
 After you corrected the separation options, which will depend on the import's lenguage, the columns with values that had spaces on them shouldn't be separated anymore. In our example, now the university's full name is in one cell.
 <br />
+<br />
 
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Sharing%20already%20uploaded%20data%20images/right-setting.png" width=90% height=90%>
+<br />
 <br />
 
 >### Filling in the customized table <a name="filling"></a>
