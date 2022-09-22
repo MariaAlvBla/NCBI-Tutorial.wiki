@@ -3,7 +3,7 @@
 
 Once data is archived, NCBI's SRA creates a summary metadata table of the sample metadata (e.g., the sample's geographic location and sample type) and technical metadata (e.g., the sequencer used) for all samples in that BioProject or BioSample. As there are no standard nomenclatures for many of these fields, integrating metadata from different projects is difficult. For example, the word amplicon can be written as *amplicon*, *Amplicon* or *AMPLICON*, and this creates a problem when combining  several projects where the meaning of these values is identical, but they are named differently, hindering the large scale analysis of genetic data.
 
-For the Datathon, we have created a custom table with fixed nomenclatures for categories that are essential for large scale analysis. Following this standard nomenclature facilitates the sharing and combining of data by researchers. *This tutorial will guide users on how to access and transform existing NCBI SRA metadata tables to this standard nomenclature.
+For the Datathon, we have created a custom table with fixed nomenclatures for categories that are essential for large-scale analysis. Following this standard nomenclature facilitates the sharing and combining of data by researchers. *This tutorial will guide users on how to access and transform existing NCBI SRA metadata tables to this standard nomenclature.
 <br />
 <br />
 <br />
@@ -144,7 +144,14 @@ Alternatively you can download specific **Runs** by checking on the boxes corres
 <br />
 <br />
 
->## Filling in the Datathon's customized excel table <a name="filling"></a>
+>## Transfering metadata to the Datathon's customized table <a name="transfering"></a>
+<br />
+
+After having download NCBI's summary table, it must be opened with [specific settings](#summary) to display it's information correctly. After having opened it, some of it's data needs to be [transfered to a customized table](#filling) created for the Datathon, to ensure that all shared data has a consistent format. 
+
+<br />
+
+>### Opening NCBI's summary table <a name="opening">
 <br />
 
 If you followed the steps in the [previous section](#summary), you will now have a text file (.txt) with the name **SraRunTable**. Instead of opening it with a text procesor, open it with software such as  **Open Office Calc**, or **Excel**.
@@ -155,21 +162,20 @@ In the following picture the settings are wrong and the columns that had values 
 <br />
 <br />
 
-<img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Sharing%20already%20uploaded%20data%20images/wrong-setting.png" width=90% height=90%>
+<img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Sharing%20already%20uploaded%20data%20images/wrong-setting.png" width=70% height=70%>
+<br />
+<br />
 
 After you corrected the separation options, which will depend on the import's lenguage, the columns with values that had spaces on them shouldn't be separated anymore. In our example, now the university's full name is in one cell.
-
 <br />
 
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Sharing%20already%20uploaded%20data%20images/right-setting.png" width=90% height=90%>
-
-
 <br />
-
 
 >### Filling in the customized table <a name="filling"></a>
 <br />
 Now you can download and open the following custom table:
+
 <br />
 <br />
 
