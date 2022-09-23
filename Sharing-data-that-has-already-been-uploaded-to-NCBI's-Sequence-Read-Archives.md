@@ -146,7 +146,7 @@ Alternatively, you can download specific **Runs** by checking on the boxes corre
 >## Transfering metadata to the Datathon's customized table <a name="transfering"></a>
 <br />
 
-After having download NCBI's summary table, it must be opened with [specific settings](#summary) to display its information correctly. After having opened it, some of its data needs to be [transfered to a customized table](#filling) created for the Datathon, to ensure that all shared data has a consistent format. 
+After having download NCBI's summary table, it must be opened with [specific settings](#opening) to display its information correctly. After having opened it, some of its data needs to be [transfered to a customized table](#filling) created for the Datathon, to ensure that all shared data has a consistent format. 
 
 <br />
 
