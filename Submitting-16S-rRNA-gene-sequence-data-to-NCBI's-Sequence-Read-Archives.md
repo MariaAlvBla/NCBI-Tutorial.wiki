@@ -1,5 +1,5 @@
 <br />
-This instructive provides step-to-step instructions to deposit 16S rRNA gene amplicon sequence data.
+This instructive provides step-to-step instructions to deposit 16S rRNA gene amplicon sequence data to the National Center for Biotechnology Information (NCBI).
 <br />
 <br />
 <br />
