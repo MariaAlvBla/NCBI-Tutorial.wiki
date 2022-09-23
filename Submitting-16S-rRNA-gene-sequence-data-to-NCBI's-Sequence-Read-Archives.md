@@ -158,7 +158,7 @@ Depending on your answers at this step, the next steps would follow one of these
 <br />
 <br />
 
-The default **release date** is **Release immediately following processing**, but you can select a specific date for releasing your data. If you don’t know the exact data you can change it even after having finished the submission by clicking on the [***Manage tab*** at the Submission Portal](#changing).
+The default **release date** is **Release immediately following processing**, but you can select a specific date for releasing your data. If you don’t know the exact date you can change it even after having finished the submission by clicking on the [***Manage tab*** at the Submission Portal](#changing).
 <br />
 <br />
 
