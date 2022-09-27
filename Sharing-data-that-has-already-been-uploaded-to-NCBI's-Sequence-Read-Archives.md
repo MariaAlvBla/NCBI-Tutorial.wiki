@@ -1,8 +1,8 @@
 <br />
 
-Once data is archived, NCBI's SRA creates a summary table of the sample's metadata (e.g., the sample's geographic location and sample type) and technical metadata (e.g., the sequencer used) for all samples in that BioProject or BioSample. As there are no standard nomenclatures for many of these fields, integrating metadata from different projects is difficult. For example, the word amplicon can be written as *amplicon*, *Amplicon* or *AMPLICON*, and this creates a problem when combining several projects where the meaning of these values is identical, but they are named differently, hindering the large scale analysis of genetic data.
+Once data is archived, NCBI's SRA creates a summary table of the sample's metadata (e.g., the sample's geographic location and sample type) and technical metadata (e.g., the sequencer used) for all samples in a BioProject or BioSample. There are no standard nomenclatures for many of these fields, so integrating metadata from different projects is difficult. For example, the word amplicon can be written as *amplicon*, *Amplicon*, or *AMPLICON*, and this creates a problem when combining several projects where the meaning of these values is identical, but they are named differently, hindering the large scale analysis of genetic data.
 
-For the Datathon, we have created a custom table with fixed nomenclatures for categories that are essential for large-scale analysis. Following this standard nomenclature facilitates the sharing and combining of data by researchers. *This tutorial will guide users on how to access and transform existing NCBI SRA metadata tables to this standard nomenclature.
+For the Datathon, we have created a custom table with fixed nomenclatures for categories essential for large-scale analysis. Following this standard, nomenclature facilitates researchers' sharing and combining of data. *This tutorial will guide users on accessing and transforming existing NCBI SRA metadata tables to this standard nomenclature.
 <br />
 <br />
 <br />
@@ -23,7 +23,7 @@ For the Datathon, we have created a custom table with fixed nomenclatures for ca
 >## Accessing the metadata associated with a BioProject <a name="accessing"></a>
 <br />
 
-To access the genetic data of either an entire **BioProject** or a specific **BioSample within a BioProject**, one must access the BioProject containing the data first. From the BioProject, one can choose to access all the **Experiments** of either the BioProject or the BioSample, this will be further explained below ([**jump to downloading the summary table**](#summary)).
+To access the genetic data of either an entire **BioProject** or a specific **BioSample within a BioProject**, one must first access the BioProject containing the data. From the BioProject, one can choose to access all the **Experiments** of either the BioProject or the BioSample. This will be further explained below. If you already know how to access **Experiments* [jump to downloading the summary table](#summary)).
 
 Accessing the data associated with a **BioProject** can be achieved in two ways: 1) if you [**remember the accession code**](#searching) and 2) if you [**don't remember it**](#tracking). Please select the option that better suits your case. 
 <br />
@@ -51,7 +51,7 @@ ____
 <br />
 
 ____
-3. The BioProject's public information will be displayed. To find the genetic information related to the BioProject click the ***number on the right of the SRA Experiments*** 
+3. The BioProject's public information will be displayed. To find the genetic information related to the BioProject, click the ***number on the right of the SRA Experiments*** 
 <br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Sharing%20already%20uploaded%20data%20images/bioproject-public.png" width=80% height=80%>
 <br />
@@ -80,7 +80,7 @@ ____
 <br />
 
 ____
-3. At the Submission Portal click on ***My submissions***.
+3. At the Submission Portal, click on ***My submissions***.
 <br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Sharing%20already%20uploaded%20data%20images/portal-submissions.png">
 <br />
@@ -94,7 +94,7 @@ ____
 <br />
 
 ____
-5. The BioProject public information will be displayed. To find the genetic information related to the BioProject click the ***number on the right of the SRA Experiments***
+5. The BioProject public information will be displayed. To find the genetic information related to the BioProject, click the ***number on the right of the SRA Experiments***
 <br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Sharing%20already%20uploaded%20data%20images/bioproject-public.png" width=80% height=80%>
 <br />
@@ -112,14 +112,14 @@ Follow these steps to access and download the summary table of the attribute and
 <br />
 <br />
 ____
-1. Click on the name of any of the **Experiments** displayed after having accessed the **SRA Experiments** in the previous section.
+1. Click on the name of any of the **Experiments** displayed after accessing the **SRA Experiments** in the previous section.
 <br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Sharing%20already%20uploaded%20data%20images/click-experiment.png">
 <br />
 <br />
 
 ____
-2. At the public display of the **Experiment** click ***All Runs*** for either the **BioProject** or the **BioSample** you are interested in. If you select the Runs of the BiopProject or BioSample, the summary table will include the information of the selected experiment as well as any other experiments included in the same BioProject or BioSample.
+2. At the public display of the **Experiment**, click ***All Runs*** for either the **BioProject** or the **BioSample** you are interested in. If you select the Runs of the BioProject or BioSample, the summary table will include the information of the selected Experiment and any other experiments included in the same BioProject or BioSample.
 <br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Sharing%20already%20uploaded%20data%20images/all-runs.png" width=80% height=80%>
 <br />
@@ -134,7 +134,7 @@ at the **Total** option.
 <br />
 
 ____
-Alternatively, you can download specific **Runs** by checking on the boxes corresponding to the runs you want to download, and clicking on ***Metadata*** at the **Selected** option.
+Alternatively, you can download specific **Runs** by checking the boxes corresponding to the runs you want to download and clicking on ***Metadata*** at the **Selected** option.
 <br />
 <br />
 
@@ -146,18 +146,18 @@ Alternatively, you can download specific **Runs** by checking on the boxes corre
 >## Transfering metadata to the Datathon's customized table <a name="transfering"></a>
 <br />
 
-After having download NCBI's summary table, it must be opened with [specific settings](#opening) to display its information correctly. After having opened it, some of its data needs to be [transfered to a customized table](#filling) created for the Datathon, to ensure that all shared data has a consistent format. 
+After downloading NCBI's summary table, it must be opened with [specific settings](#opening) to display its information correctly. After opening it, some of its data needs to be [transfered to a customized table](#filling) created for the Datathon to ensure that all shared data has a consistent format. 
 
 <br />
 
 >### Opening NCBI's summary table <a name="opening">
 <br />
 
-If you followed the steps in the [previous section](#summary), you will now have a text file (.txt) with the name **SraRunTable**. Instead of opening it with a text processor, open it with software such as  **Open Office Calc**, or **Excel**.
+If you followed the steps in the [previous section](#summary), you would now have a text file (.txt) with the name **SraRunTable**. Instead of opening it with a text processor, open it with software such as  **Open Office Calc** or **Excel**.
 
-When using **Open Office Calc** you need to check the settings of the **Separator Options** to avoid the shifting of the column's values.
+When using **Open Office Calc**, you need to check the settings of the **Separator Options** to avoid shifting the column's values.
 
-In the following picture, the settings are wrong and the columns that had values with spaces on them have been separated and shifted to the right. Instead of *University of Copenhagen* in one cell, it has been split into three columns:
+In the following picture, the settings are wrong, and the columns with values with spaces on them have been separated and shifted to the right. Instead of *University of Copenhagen* in one cell, it has been split into three columns:
 <br />
 <br />
 
@@ -165,7 +165,7 @@ In the following picture, the settings are wrong and the columns that had values
 <br />
 <br />
 
-After you corrected the separation options, which will depend on the import's language, the columns with values that had spaces on them shouldn't be separated anymore. In our example, now the university's full name is in one cell.
+After you corrected the separation options, which will depend on the import's language, the columns with values that had spaces on them shouldn't be separated anymore. In our example, the university's full name is now in one cell.
 <br />
 <br />
 
