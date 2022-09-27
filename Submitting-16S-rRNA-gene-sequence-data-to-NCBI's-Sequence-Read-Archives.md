@@ -302,6 +302,11 @@ _Note: most often, all samples within a project will be sequenced using the same
 >##### Submitting new sequence data vs submitting new metadata to already existing ones <a name="newvs"></a>
 <br />
 When submitting new BioSamples, during the [BioSample attributes step](#bioattributes), a specific name for each sample is assigned in the **sample_name** column of the [**MIMARKS.survey.soil.5.0_Dathaton.xlsx** file](#bioattributes). In the SRA Metadata step, in the [**SRA_metadata_Dathaton.xlsx** spreadsheet](#metadata), the **sample_name** must match that given to the new BioSample, to correctly link the sequence data to the metadata.
+
+If, on the other hand, you want to submit new sequences to already existing BioSamples, you have to change the first’s column name on the SRA_metadata_Dathaton.xlsx’s excel file from "*sample_name" to "biosample_accession”. Then you can add the existing BioSample's accession numbers (SAMN#) to link the new sequence files to the already existing BioSamples; and to include them in the new BioProject. How to find the accession numbers of your BioSamples was explained at the BioSample attributes step.
+
+If, on the other hand, you want to submit new sequences to already existing BioSamples, you have to change the first’s column name on the SRA_metadata_Dathaton.xlsx’s excel file from "*sample_name" to "biosample_accession”. Then you can add the existing BioSample's accession numbers (SAMN#) to link the new sequence files to the already existing BioSamples; and to include them in the new BioProject. How to find the accession numbers of your BioSamples was explained at the BioSample attributes step.
+
 <br />
 <br />
 
