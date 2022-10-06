@@ -322,7 +322,7 @@ If, on the other hand, you want to submit new sequences to already existing BioS
 >#### Step 7. Files <a name="files"></a>
 <br />
 
-In this step, you will upload the files listed in the [**SRA Metadata excel file**](#metadata). Files can be compressed using gzip or bzip2 and may be submitted in a **tar** archive, but archiving and/or compressing your files is not required. Uploading zip files is not permitted. If you are uploading a tar archive, list each file name within the archive, not the archive's name.
+In this step, you will upload the files listed in the [**SRA Metadata excel file**](https://external.ink?to=https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Datathon%20tables/). Files can be compressed using gzip or bzip2 and may be submitted in a **tar** archive, but archiving and/or compressing your files is not required. Uploading zip files is not permitted. If you are uploading a tar archive, list each file name within the archive, not the archive's name.
 
 <br />
 
