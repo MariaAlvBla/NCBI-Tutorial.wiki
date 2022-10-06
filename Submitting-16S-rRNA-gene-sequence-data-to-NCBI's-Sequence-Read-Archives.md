@@ -436,7 +436,7 @@ ____
 >## Processing  the submission<a name="processing"></a>
 <br />
 
->### The Project is being reviewed by NCBI’s staff<a name="reviewed"></a>
+>### NCBI’s staff is reviewing the Project<a name="reviewed"></a>
 <br />
 
 Once submitted, your submission will be queued for automatic processing, and you will likely get feedback within 24 hours. 
