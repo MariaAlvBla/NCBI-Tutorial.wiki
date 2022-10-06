@@ -557,7 +557,7 @@ After the **Run** is fully loaded, neither its files can be replaced nor filenam
 >## Downloading data<a name="downloading"></a>	
 <br />
 
->### Downloading data corresponding to a project <a name="downloadingone"></a>
+>### Downloading data corresponding to one accession number <a name="downloadingone"></a>
 <br />
 
 As we have seen, NCBI supports the inclusion of detailed metadata when uploading data. But downloading large amounts of sequences can be somehow tricky in this portal.
