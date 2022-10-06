@@ -306,9 +306,9 @@ When submitting the project, the SRA **Experiment** captures the unique combinat
 >##### Submitting new sequence data vs submitting new metadata to already existing ones <a name="newvs"></a>
 <br />
 
-When submitting new BioSamples, during the [BioSample attributes step](#bioattributes), a specific name for each sample is assigned in the **sample_name** column of the [**MIMARKS.survey.soil.5.0_Dathaton.xlsx** file](#bioattributes). In the SRA Metadata step, in the [**SRA_metadata_Dathaton.xlsx** spreadsheet](#metadata), the **sample_name** must match that given to the new BioSample to link the sequence data to the metadata correctly.
+When submitting new BioSamples, during the [BioSample attributes step](#bioattributes), a specific name for each sample is assigned in the **sample_name** column of the [**MIMARKS.survey.soil.5.0_Dathaton.xlsx**](https://external.ink?to=https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Datathon%20tables/). In the SRA Metadata step, in the [**SRA_metadata_Dathaton.xlsx** spreadsheet](https://external.ink?to=https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Datathon%20tables/), the **sample_name** must match that given to the new BioSample to link the sequence data to the metadata correctly.
 
-If, on the other hand, you want to submit new sequences to already existing BioSamples, you have to change the first’s column name on the SRA_metadata_Dathaton.xlsx’s excel file from "sample_name" to "biosample_accession.” Then you can add the existing BioSample's accession numbers (SAMN#) to link the new sequence files to the existing BioSamples and include them in the new BioProject. Finding accession numbers was explained in [step 5](#errors1)
+If, on the other hand, you want to submit new sequences to already existing BioSamples, you have to change the first’s column name on the SRA_metadata_Dathaton.xlsx’s excel file from "sample_name" to "biosample_accession.” Then you can add the existing BioSample's accession numbers (SAMN#) to link the new sequence files to the existing BioSamples and include them in the new BioProject. Finding accession numbers was explained in [step 5](#bioattributes)
 
 <br />
 <br />
