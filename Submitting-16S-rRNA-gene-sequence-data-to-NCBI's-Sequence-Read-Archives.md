@@ -141,9 +141,9 @@ Here, the data archiver will be asked to include professional information. We re
 <br />
 <br />
 
-The **BioProject** represents the research project from which the dataset originated. The information supplied in the **BiOSample** provides context to your experimental data. Every metagenome, time point, tissue type, or treatment type must have its own BioSample, but biological and technical replicates are not unique BioSamples. If the data you submit is not linked to any previously submitted data, select **No** for the BioProject and BioSample categories in this step. 
+The **BioProject** represents the research project from which the dataset originated. The information supplied in the **BioSample** provides context to your experimental data. Every metagenome, time point, tissue type, or treatment type must have its own BioSample, but technical replicates are not unique BioSamples. If the data you submit is not linked to any previously submitted data, select **No** for the BioProject and BioSample categories in this step. 
 
-*Note: most often, each sample will also be its own BioSample. If unsure, it is best to have each sample be a separate BioSample.*
+*Note: most often, each sample will also be its own BioSample. If the sequences are technical replicates, therefore, several sequences of the same ADN, they belong to the same BioSample. If unsure, it is best to have each sample be a separate BioSample.*
 
 <br />
 
