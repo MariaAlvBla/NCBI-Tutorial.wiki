@@ -183,6 +183,7 @@ Now you can download and open the following custom table:
 [**Already_uploaded_Data_Dataton.xlsx**](https://external.ink?to=https://external.ink?to=https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Datathon%20tables/)
 
 <br />
+
 This table includes the names of selected columns from NCBI's summary table. Please transfer only the information from these selected columns, and contact the MICODA team if you would like to add more columns to the file. Makes sure you have carefully read the instructions provided in the table before filling in the data, and keep in mind that some of the columns have drop-down menus.
 
 If you want to include your data in MiCoDA's database, please send the version of Already_uploaded_Data_Dataton.xlsx, that you submitted to NCBI, to contact.micoda@gmail.com. When sending it, please change the file's name to include the last name of the first three authors of the data in the following manner "Last name author 1_Last name author 2_Last name author 3_Already_uploaded_Data_Dataton.xlsx", and include in the email the full name of each author and their contact emails.
