@@ -210,9 +210,11 @@ For the **Datathon**, select ***Uploading a file using Excel format*** and use t
 
 <br />
 
-Please read the instructions included in the Excel file carefully before filling in the values. Remember that you can only upload the tab-delimited text file version of the sheet **MIMARKS.survey.soil.5.0**. If working in Excel, export this spreadsheet as a tab-delimited file.
+Please read the instructions included in the Excel file carefully before filling in the values. Remember that you can only upload the tab-delimited text file version of the sheet **MIMARKS.survey.soil.5.0**. If working in Excel, export this spreadsheet as a tab-delimited file. When exporting the spreadsheet it's not necessary to erase the rows with instructions above the columns.
 
 The **sample_name** you give each sample in the attribute table will be again used at the **SRA metadata table** to link the sequence data and metadata. The sample names must be identical in both Excel files to be linked together.
+
+If you want to include your data in MiCoDA's database please send the version of MIMARKS.survey.soil.5.0_Dathaton.xlsx, that you submitted to NCBI, to contact.micoda@gmail.com. When sending it, please change the file's name to include the last name of the first three authors of the data in the following manner "Last name author 1_Last name author 2_Last name author 3_MIMARKS.survey.soil.5.0_Dathaton.xlsx", and include in the email the full name of each author and their contact emails.
 
 <br />
 
@@ -293,6 +295,8 @@ Please read the instructions included in the spreadsheet carefully before fillin
 When submitting the project, the SRA **Experiment** captures the unique combination of techniques used to sequence a particular sample (i.e., each combination of **library + sequencing strategy + layout + instrument model** represents a different experiment). 
 
 *Note: most often, all samples within a project will be sequenced using the same combination of techniques and will thus belong to a single Experiment. The most common exception is when two gene regions (e.g., 16S rRNA and ITS) are sequenced for the same project.* 
+
+If you want to include your data in MiCoDA's database, please send the version of SRA_metadata_Datathon.xlsx, that you submitted to NCBI, to contact.micoda@gmail.com. When sending it, please change the file's name to include the last name of the first three authors of the data in the following manner "Last name author 1_Last name author 2_Last name author 3_SRA_metadata_Datathon.xlsx", and include in the email the full name of each author and their contact emails.
 
 <br />
 
