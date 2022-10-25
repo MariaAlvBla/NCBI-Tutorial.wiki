@@ -177,13 +177,17 @@ In the **Public description**, provide information that best describes your rese
 >#### Step 4. BioSample type<a name="biotype"></a>
 <br />
 
-In this step, you will select a **Package** that best fits the nature of your Biosample. According to your chosen Package, the Submission Portal will supply you with a customized **attribute table** for the [next step](#bioattributes) that best describes the context of your BioSamples.
-
-Select Package ***MIMARKS Survey related***. In the drop-down menu, select the sample type that better describes your sample.
+In this step, you would usually select a **Package** that best fits the nature of your Biosample. According to your chosen Package, the Submission Portal would supply you with a specific **attribute table** for the [next step](#bioattributes). For the Datathon we have created a customized table to homogenize the spelling of data entered in the tables. Our table was created from the table given by NCBI when selecting the specific settings shown in the following picture. First, select the package ***MIMARKS Survey related***, then, in the drop-down menu select the sample type ***soil***.
 
 <br />
 
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/First%20time%20upload%20images/biosample-type-section.png" width=70% height=70%>
+<br />
+<br />
+
+If your data doesn't come from the soil and you consider that our custom table lacks some categories necessary to describe your type of data; you can select the BioSample type that adjusts better to your data. Then, you can compare the columns of NCBI's table and the Datathon's custom data, and add the columns that are mandatory for the Datathon but are missing from NCBI's table. The mandatory columns are marked in green and orange on our custom table.
+
+When you do this, please write only the "accepted values" specified at the **Key tab** of the custom table in these mandatory columns. Please use the exact spelling. This way, it's possible to maintain a homogenized format for all the data shared in the Datathon.
 <br />
 <br />
 
