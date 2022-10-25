@@ -184,3 +184,5 @@ Now you can download and open the following custom table:
 
 <br />
 This table includes the names of selected columns from NCBI's summary table. Please transfer only the information from these selected columns, and contact the MICODA team if you would like to add more columns to the file. Makes sure you have carefully read the instructions provided in the table before filling in the data, and keep in mind that some of the columns have drop-down menus.
+
+*Note: If you want to share the information of several BioProjects, please fill in a separate table for each BioProject.*
