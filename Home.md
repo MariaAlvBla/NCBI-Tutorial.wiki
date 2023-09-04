@@ -29,6 +29,12 @@ To facilitate the sharing of data we have created two tutorials:
 
 <br />
 
+**Content's license:** [CC0-1.0](https://github.com/MariaAlvBla/Dataton-2022/blob/main/LICENSE)
+
+<br />
+
+<br />
+
 *Contact the MICODA Team:* <contact.micoda@gmail.com>
 
 <br />
