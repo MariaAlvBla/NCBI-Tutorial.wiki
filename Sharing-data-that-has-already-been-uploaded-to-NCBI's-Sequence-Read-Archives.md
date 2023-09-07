@@ -180,7 +180,7 @@ Now you can download and open the following custom table:
 <br />
 <br />
 
-[**Already_uploaded_Data_Dataton.xlsx**](https://external.ink?to=https://external.ink?to=https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Datathon%20tables/)
+[**Already_uploaded_Data_Dataton.xlsm**](https://external.ink?to=https://external.ink?to=https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Datathon%20tables/)
 
 <br />
 
