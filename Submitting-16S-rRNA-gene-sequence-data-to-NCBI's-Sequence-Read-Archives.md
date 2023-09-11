@@ -206,7 +206,7 @@ For the **Datathon**, select ***Uploading a file using Excel format*** and use t
 <br />
 <br />
 
-[**MIMARKS.survey.soil.5.0_Dathaton.xlsx**](https://external.ink?to=https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Datathon%20tables/)
+[**MIMARKS.survey.soil.5.0_Dathaton.xlsm**](https://external.ink?to=https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Datathon%20tables/)
 
 <br />
 
@@ -214,7 +214,7 @@ Please read the instructions included in the Excel file carefully before filling
 
 The **sample_name** you give each sample in the attribute table will be again used at the **SRA metadata table** to link the sequence data and metadata. The sample names must be identical in both Excel files to be linked together.
 
-If you want to include your data in MiCoDA's database please send the version of MIMARKS.survey.soil.5.0_Dathaton.xlsx, that you submitted to NCBI, to contact.micoda@gmail.com. When sending it, please change the file's name to include the last name of the first three authors of the data in the following manner "Last name author 1_Last name author 2_Last name author 3_MIMARKS.survey.soil.5.0_Dathaton.xlsx", and include in the email the full name of each author and their contact emails.
+If you want to include your data in MiCoDA's database please send the version of MIMARKS.survey.soil.5.0_Dathaton.xlsm, that you submitted to NCBI, to contact.micoda@gmail.com. When sending it, please change the file's name to include the last name of the first three authors of the data in the following manner "Last name author 1_Last name author 2_Last name author 3_MIMARKS.survey.soil.5.0_Dathaton.xlsm", and include in the email the full name of each author and their contact emails.
 
 <br />
 
@@ -250,7 +250,7 @@ Less often, this Error may arise if you attempt to deposit sequences that have a
 If you want to include an existing BioSample in the new BioProject, go back to the [General Info tab](#general) and select *Yes* to the question *Did you already register BioSamples for this data set?*. The SRA Submission Wizard will then skip the BioSample type and attributes steps.
 <br />
 
-If you are using the [**SRA_metadata_Datathon.xlsx**, in the SRA metadata step](#metadata), you need to change the first column's name from **sample_name** to **biosample_accession**. Then you can add the existing BioSample's accession numbers **(SAMN#)** to link the new sequence files to the existing BioSamples and include them in the new BioProject. 
+If you are using the [**SRA_metadata_Datathon.xlsm**, in the SRA metadata step](#metadata), you need to change the first column's name from **sample_name** to **biosample_accession**. Then you can add the existing BioSample's accession numbers **(SAMN#)** to link the new sequence files to the existing BioSamples and include them in the new BioProject. 
 <br />
 <br />
 
@@ -287,7 +287,7 @@ For the **Datathon**, select ***Uploading a file using Excel format*** and use t
 <br />
 <br />
 
-[**SRA_metadata_Datathon.xlsx**](https://external.ink?to=https://external.ink?to=https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Datathon%20tables/)
+[**SRA_metadata_Datathon.xlsm**](https://external.ink?to=https://external.ink?to=https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Datathon%20tables/)
 <br />
 
 Please read the instructions included in the spreadsheet carefully before filling in the values. You can only upload the tab-delimited text file version of the spreadsheet **SRA data**. If working in Excel, export that spreadsheet as a tab-delimited file. 
@@ -296,7 +296,7 @@ When submitting the project, the SRA **Experiment** captures the unique combinat
 
 *Note: most often, all samples within a project will be sequenced using the same combination of techniques and will thus belong to a single Experiment. The most common exception is when two gene regions (e.g., 16S rRNA and ITS) are sequenced for the same project.* 
 
-If you want to include your data in MiCoDA's database, please send the version of SRA_metadata_Datathon.xlsx, that you submitted to NCBI, to contact.micoda@gmail.com. When sending it, please change the file's name to include the last name of the first three authors of the data in the following manner "Last name author 1_Last name author 2_Last name author 3_SRA_metadata_Datathon.xlsx", and include in the email the full name of each author and their contact emails.
+If you want to include your data in MiCoDA's database, please send the version of SRA_metadata_Datathon.xlsx, that you submitted to NCBI, to contact.micoda@gmail.com. When sending it, please change the file's name to include the last name of the first three authors of the data in the following manner "Last name author 1_Last name author 2_Last name author 3_SRA_metadata_Datathon.xlsm", and include in the email the full name of each author and their contact emails.
 
 <br />
 
@@ -314,9 +314,9 @@ If you want to include your data in MiCoDA's database, please send the version o
 >##### Submitting new sequence data vs submitting new metadata to already existing ones <a name="newvs"></a>
 <br />
 
-When submitting new BioSamples, during the [BioSample attributes step](#bioattributes), a specific name for each sample is assigned in the **sample_name** column of the [**MIMARKS.survey.soil.5.0_Dathaton.xlsx**](https://external.ink?to=https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Datathon%20tables/). In the SRA Metadata step, in the [**SRA_metadata_Dathaton.xlsx** spreadsheet](https://external.ink?to=https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Datathon%20tables/), the **sample_name** must match that given to the new BioSample to link the sequence data to the metadata correctly.
+When submitting new BioSamples, during the [BioSample attributes step](#bioattributes), a specific name for each sample is assigned in the **sample_name** column of the [**MIMARKS.survey.soil.5.0_Dathaton.xlsm**](https://external.ink?to=https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Datathon%20tables/). In the SRA Metadata step, in the [**SRA_metadata_Dathaton.xlsm** spreadsheet](https://external.ink?to=https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Datathon%20tables/), the **sample_name** must match that given to the new BioSample to link the sequence data to the metadata correctly.
 
-If, on the other hand, you want to submit new sequences to already existing BioSamples, you have to change the first’s column name on the SRA_metadata_Dathaton.xlsx’s excel file from "sample_name" to "biosample_accession.” Then you can add the existing BioSample's accession numbers (SAMN#) to link the new sequence files to the existing BioSamples and include them in the new BioProject. Finding accession numbers was explained in [step 5](#bioattributes)
+If, on the other hand, you want to submit new sequences to already existing BioSamples, you have to change the first’s column name on the SRA_metadata_Dathaton.xlsm’s excel file from "sample_name" to "biosample_accession.” Then you can add the existing BioSample's accession numbers (SAMN#) to link the new sequence files to the existing BioSamples and include them in the new BioProject. Finding accession numbers was explained in [step 5](#bioattributes)
 
 <br />
 <br />
