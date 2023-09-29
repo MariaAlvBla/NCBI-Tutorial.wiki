@@ -146,7 +146,7 @@ Alternatively, you can download specific **Runs** by checking the boxes correspo
 >## Transfering metadata to the Datathon's customized table <a name="transfering"></a>
 <br />
 
-After downloading NCBI's summary table, it must be opened with [specific settings](#opening) to display its information correctly. After opening it, some of its data needs to be [transfered to a customized table](#filling) created for the Datathon to ensure that all shared data has a consistent format. 
+After downloading NCBI's summary table, it must be opened with [specific settings](#opening) to display its information correctly. After opening it, some of its data needs to be [transferred to a customized table](#filling) created for the Datathon to ensure that all shared data has a consistent format. 
 
 <br />
 
@@ -180,7 +180,7 @@ Now you can download and open the following custom table:
 <br />
 <br />
 
-[**Already_uploaded_Data_Dataton.xlsm**](https://external.ink?to=https://external.ink?to=https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Datathon%20tables/)
+[**Already_uploaded_Data_Dataton.xlsm**](https://external.ink?to=https://external.ink?to=https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Datathon%20tables/) *This table contains Excel Macros, and they should be manually habilitated. For that, before opening the table, open the file's **Properties**, and in the **General** tab, tick the **Unblock box** at the **Security** section. 
 
 <br />
 
