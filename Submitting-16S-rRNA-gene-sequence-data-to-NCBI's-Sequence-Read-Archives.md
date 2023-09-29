@@ -250,7 +250,7 @@ Less often, this Error may arise if you attempt to deposit sequences that have a
 If you want to include an existing BioSample in the new BioProject, go back to the [General Info tab](#general) and select *Yes* to the question *Did you already register BioSamples for this data set?*. The SRA Submission Wizard will then skip the BioSample type and attributes steps.
 <br />
 
-If you are using the [**SRA_metadata_Datathon.xlsm**, in the SRA metadata step](#metadata), you need to change the first column's name from **sample_name** to **biosample_accession**. Then you can add the existing BioSample's accession numbers **(SAMN#)** to link the new sequence files to the existing BioSamples and include them in the new BioProject. 
+If you want to deposit new sequences to previously deposited *BioSamples*, [in the SRA metadata step](#metadata), you should use the table [**SRA_metadata_Dataton_EN_previous biosamples.xlsm**](https://github.com/MariaAlvBla/NCBI-Tutorial/tree/main/Datathon%20tables/Already%20uploaded%20BioSamples). In this table, the accession codes of the *BioSamples (SAMN#)* should be added to the **biosample_accession** column to link the new sequence files to the pre-existing *Biosamples*, and thus include them in the new *BioProject*.
 <br />
 <br />
 
@@ -316,8 +316,7 @@ If you want to include your data in MiCoDA's database, please send the version o
 
 When submitting new BioSamples, during the [BioSample attributes step](#bioattributes), a specific name for each sample is assigned in the **sample_name** column of the [**MIMARKS.survey.soil.5.0_Dathaton.xlsm**](https://external.ink?to=https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Datathon%20tables/). In the SRA Metadata step, in the [**SRA_metadata_Dathaton.xlsm** spreadsheet](https://external.ink?to=https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Datathon%20tables/), the **sample_name** must match that given to the new BioSample to link the sequence data to the metadata correctly.
 
-If, on the other hand, you want to submit new sequences to already existing BioSamples, you have to change the first’s column name on the SRA_metadata_Dathaton.xlsm’s excel file from "sample_name" to "biosample_accession.” Then you can add the existing BioSample's accession numbers (SAMN#) to link the new sequence files to the existing BioSamples and include them in the new BioProject. Finding accession numbers was explained in [step 5](#bioattributes)
-
+If, on the other hand, you want to deposit sequences to pre-existing *BioSamples*, [in the SRA metadata step](I#metadata), you must use the table [SRA_metadata_Dataton_ES_previous biosamples.xlsm](https://github.com/MariaAlvBla/NCBI-Tutorial/tree/main/Datathon%20tables/Already%20uploaded%20BioSamples). In this table, the accession codes of the *BioSamples (SAMN#)* should be added to the biosample_accession column to link the new sequence files to the pre-existing *BioSamples*, and thus include them in the new *BioProject*. How to find the *BioSamples* access codes was explained in [step 4](#errors1).
 <br />
 <br />
 
