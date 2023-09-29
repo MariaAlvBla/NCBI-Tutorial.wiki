@@ -206,7 +206,7 @@ For the **Datathon**, select ***Uploading a file using Excel format*** and use t
 <br />
 <br />
 
-[**MIMARKS.survey.soil.5.0_Dathaton.xlsm**](https://external.ink?to=https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Datathon%20tables/)
+[**MIMARKS.survey.soil.5.0_Dathaton.xlsm**](https://external.ink?to=https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Datathon%20tables/) *This table contains Excel Macros, and they should be manually habilitated. For that, before opening the table, open the file's **Properties**, and in the **General** tab, tick the **Unblock box** at the **Security** section.
 
 <br />
 
@@ -251,6 +251,7 @@ If you want to include an existing BioSample in the new BioProject, go back to t
 <br />
 
 If you want to deposit new sequences to previously deposited *BioSamples*, [in the SRA metadata step](#metadata), you should use the table [**SRA_metadata_Datathon_EN_previous biosamples.xlsm**](https://github.com/MariaAlvBla/NCBI-Tutorial/tree/main/Datathon%20tables/Already%20uploaded%20BioSamples). In this table, the accession codes of the *BioSamples (SAMN#)* should be added to the **biosample_accession** column to link the new sequence files to the pre-existing *Biosamples*, and thus include them in the new *BioProject*.
+*This table contains Excel Macros, and they should be manually habilitated. For that, before opening the table, open the file's **Properties**, and in the **General** tab, tick the **Unblock box** at the **Security** section.
 <br />
 <br />
 
@@ -287,7 +288,7 @@ For the **Datathon**, select ***Uploading a file using Excel format*** and use t
 <br />
 <br />
 
-[**SRA_metadata_Datathon.xlsm**](https://external.ink?to=https://external.ink?to=https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Datathon%20tables/)
+[**SRA_metadata_Datathon.xlsm**](https://external.ink?to=https://external.ink?to=https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Datathon%20tables/) *This table contains Excel Macros, and they should be manually habilitated. For that, before opening the table, open the file's **Properties**, and in the **General** tab, tick the **Unblock box** at the **Security** section.
 <br />
 
 Please read the instructions included in the spreadsheet carefully before filling in the values. You can only upload the tab-delimited text file version of the spreadsheet **SRA data**. If working in Excel, export that spreadsheet as a tab-delimited file. 
@@ -317,6 +318,8 @@ If you want to include your data in MiCoDA's database, please send the version o
 When submitting new BioSamples, during the [BioSample attributes step](#bioattributes), a specific name for each sample is assigned in the **sample_name** column of the [**MIMARKS.survey.soil.5.0_Dathaton.xlsm**](https://external.ink?to=https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Datathon%20tables/). In the SRA Metadata step, in the [**SRA_metadata_Dathaton.xlsm** spreadsheet](https://external.ink?to=https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Datathon%20tables/), the **sample_name** must match that given to the new BioSample to link the sequence data to the metadata correctly.
 
 If, on the other hand, you want to deposit sequences to pre-existing *BioSamples*, [in the SRA metadata step](#metadata), you must use the table [SRA_metadata_Datathon_EN_previous biosamples.xlsm](https://github.com/MariaAlvBla/NCBI-Tutorial/tree/main/Datathon%20tables/Already%20uploaded%20BioSamples). In this table, the accession codes of the *BioSamples (SAMN#)* should be added to the biosample_accession column to link the new sequence files to the pre-existing *BioSamples*, and thus include them in the new *BioProject*. How to find the *BioSamples* access codes was explained in [step 4](#errors1).
+
+*All of these tables contains Excel Macros, and they should be manually habilitated. For that, before opening the table, open the file's **Properties**, and in the **General** tab, tick the **Unblock box** at the **Security** section.
 <br />
 <br />
 
