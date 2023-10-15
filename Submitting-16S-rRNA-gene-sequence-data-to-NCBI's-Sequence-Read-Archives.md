@@ -187,7 +187,7 @@ In this step, you would usually select a **Package** that best fits the nature o
 
 If your data doesn't come from the soil and you consider that our custom table lacks some categories necessary to describe your type of data; you can select the BioSample type that adjusts better to your data. Then, you can compare the columns of NCBI's table and the Datathon's custom data, and add the columns that are mandatory for the Datathon but are missing from NCBI's table. The mandatory columns are marked in green and orange on our custom table.
 
-When you do this, please write only the "accepted values" specified at the **Key tab** of the custom table in these mandatory columns. Please use the exact spelling. This way, it's possible to maintain a homogenized format for all the data shared in the Datathon.
+When you do this, please write only the "accepted values" specified at the **Key tab** of the custom table in these mandatory columns. Use the exact spelling. This way, it's possible to maintain a homogenized format for all the data shared in the Datathon.
 <br />
 <br />
 
@@ -210,11 +210,11 @@ For the **Datathon**, select ***Uploading a file using Excel format*** and use t
 
 <br />
 
-Please read the instructions included in the Excel file carefully before filling in the values. Remember that you can only upload the tab-delimited text file version of the sheet **MIMARKS.survey.soil.5.0**. If working in Excel, export this spreadsheet as a tab-delimited file. When exporting the spreadsheet it's not necessary to erase the rows with instructions above the columns.
+Please read carefully the instructions included in the excel before filling in the table. Note that to upload the table to NCBI, you must first delete the sheet named _"Key"_, and then save the file in **.xlsx** format. Keep in mind that when exporting the excel sheet it is not necessary to delete the rows with instructions.
 
 The **sample_name** you give each sample in the attribute table will be again used at the **SRA metadata table** to link the sequence data and metadata. The sample names must be identical in both Excel files to be linked together.
 
-If you want to include your data in MiCoDA's database please send the version of MIMARKS.survey.soil.5.0_Dathaton.xlsm, that you submitted to NCBI, to contact.micoda@gmail.com. When sending it, please change the file's name to include the last name of the first three authors of the data in the following manner "Last name author 1_Last name author 2_Last name author 3_MIMARKS.survey.soil.5.0_Dathaton.xlsm", and include in the email the full name of each author and their contact emails.
+If you want to include your data in MiCoDA's database please send the version of MIMARKS.survey.soil.5.0_Dathaton.xlsm, that you submitted to NCBI, to contact.micoda@gmail.com. When sending it, change the file's name to include the last name of the first three authors of the data in the following manner "Last name author 1_Last name author 2_Last name author 3_MIMARKS.survey.soil.5.0_Dathaton.xlsm", and include in the email the full name of each author and their contact emails.
 
 <br />
 
@@ -232,11 +232,11 @@ After filling out values for attributes provided in the template, your individua
 
 **Solution**
 
-Make sure the combined value of all attributes is unique for each Biological sample. Note that **sample name**, **sample title**, and **description** are not included in this check for the uniqueness of the sample's attributes. If this problem arises because of biological replicates, please add a replicate column to the sheet and record the replicate numbers to differentiate them.
+Make sure the combined value of all attributes is unique for each Biological sample. Note that **sample name**, **sample title**, and **description** are not included in this check for the uniqueness of the sample's attributes. If necessary, you can add new columns that allow you to differentiate the samples. If this problem arises because of biological replicates, please add a replicate column to the sheet and record the replicate numbers to differentiate them. If, on the other hand, technical replicas are involved, they go in a single BioSample and the replicas are placed in the same row of the table used [in the SRA metadata step](#metadata).
 
 <br />
 
-***Error: Multiple BioSamples cannot have identical attributes***
+***Error: These samples have the same Sample Names and identical attributes***
 
 <br />
 
@@ -247,10 +247,7 @@ Less often, this Error may arise if you attempt to deposit sequences that have a
 
 **Solution**
 
-If you want to include an existing BioSample in the new BioProject, go back to the [General Info tab](#general) and select *Yes* to the question *Did you already register BioSamples for this data set?*. The SRA Submission Wizard will then skip the BioSample type and attributes steps.
-<br />
-
-If you want to deposit new sequences to previously deposited *BioSamples*, [in the SRA metadata step](#metadata), you should use the table [**SRA_metadata_Datathon_EN_previous biosamples.xlsm**](https://github.com/MariaAlvBla/NCBI-Tutorial/tree/main/Datathon%20tables/Already%20uploaded%20BioSamples). In this table, the accession codes of the *BioSamples (SAMN#)* should be added to the **biosample_accession** column to link the new sequence files to the pre-existing *Biosamples*, and thus include them in the new *BioProject*.
+If you want to deposit new sequences to previously deposited *BioSamples*, go back to the [General Info tab](#general) and select _Yes_ to the question _Did you already register BioSamples for this data set?_. The SRA Submission Wizard will then skip the BioSample type and attributes steps. [In the SRA metadata step](#metadata), you need to sue the table [**SRA_metadata_Datathon_EN_previous biosamples.xlsm**](https://github.com/MariaAlvBla/NCBI-Tutorial/tree/main/Datathon%20tables/Already%20uploaded%20BioSamples). In this table, the accession codes of the *BioSamples (SAMN#)* should be added to the **biosample_accession** column to link the new sequence files to the pre-existing *Biosamples*.
 *This table contains Excel Macros, and they should be manually habilitated. For that, before opening the table, open the file's **Properties**, and in the **General** tab, tick the **Unblock box** at the **Security** section.
 <br />
 <br />
@@ -291,13 +288,13 @@ For the **Datathon**, select ***Uploading a file using Excel format*** and use t
 [**SRA_metadata_Datathon.xlsm**](https://external.ink?to=https://external.ink?to=https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Datathon%20tables/) *This table contains Excel Macros, and they should be manually habilitated. For that, before opening the table, open the file's **Properties**, and in the **General** tab, tick the **Unblock box** at the **Security** section.
 <br />
 
-Please read the instructions included in the spreadsheet carefully before filling in the values. You can only upload the tab-delimited text file version of the spreadsheet **SRA data**. If working in Excel, export that spreadsheet as a tab-delimited file. 
+Please read the instructions included in the spreadsheet carefully before filling in the values. You can only upload the tab-delimited text file version of the spreadsheet **SRA data**. If working in Excel, export that spreadsheet as a tab-delimited file. If this doesn't work, you can try uploading the Excel document after deleting the sheets that are not **SRA data** and saving the file as xslx. 
 
-When submitting the project, the SRA **Experiment** captures the unique combination of techniques used to sequence a particular sample (i.e., each combination of **library + sequencing strategy + layout + instrument model** represents a different experiment). 
+When submitting the project, the SRA **Experiment** captures the unique combination of techniques used to sequence a particular sample (i.e., each combination of **library + sequencing strategy + layout + instrument model** represents a different experiment). If two of your sequences have exactly the same values in these columns, it is a clear indication that they are technical replicates and should be in the same row.
 
 *Note: most often, all samples within a project will be sequenced using the same combination of techniques and will thus belong to a single Experiment. The most common exception is when two gene regions (e.g., 16S rRNA and ITS) are sequenced for the same project.* 
 
-If you want to include your data in MiCoDA's database, please send the version of SRA_metadata_Datathon.xlsx, that you submitted to NCBI, to contact.micoda@gmail.com. When sending it, please change the file's name to include the last name of the first three authors of the data in the following manner "Last name author 1_Last name author 2_Last name author 3_SRA_metadata_Datathon.xlsm", and include in the email the full name of each author and their contact emails.
+If you want to include your data in MiCoDA's database, please send the version of SRA_metadata_Datathon.xlsx, that you submitted to NCBI, to contact.micoda@gmail.com. Before sending it, change the file's name to include the last name of the first three authors of the data in the following manner "Last name author 1_Last name author 2_Last name author 3_SRA_metadata_Datathon.xlsm", and include in the email the full name of each author and their contact emails.
 
 <br />
 
