@@ -1,5 +1,5 @@
 <br />
-This instructive provides step-to-step instructions to deposit 16S rRNA gene amplicon sequence data to the National Center for Biotechnology Information (NCBI).
+This instructive provides step-to-step instructions to deposit 16S rRNA and ITS regions gene amplicon sequence data to the National Center for Biotechnology Information (NCBI).
 <br />
 <br />
 <br />
@@ -81,12 +81,14 @@ ____
 ____
 3. The main page of the Submission Portal will be displayed. For the occasion of the Datathon, ***write 16S rRNA*** in the search bar and ***click SRA***. 
 <br />
+**You should also right 16S rRNA if you are depositing ITS sequences. If your write ITS on the search bar, it will lead you to the GenBank portal, which is not suitable for submitting unassembled sequence reads**
+<br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/First%20time%20upload%20images/portal-submit.png">
 <br /> 
 <br />
 
 ____
-4. A webpage about the Sequence Read Archive (SRA) will be displayed. SRA specializes in high throughput sequence data, including 16S rRNA gene sequence data.Click ***Submit***.
+4. A webpage about the Sequence Read Archive (SRA) will be displayed. Click ***Submit***.
 <br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/First%20time%20upload%20images/sra-submit.png">
 <br />
