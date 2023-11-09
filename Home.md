@@ -3,14 +3,14 @@
 # Datathon: a data archiving for equitability in microbial ecology #
 <br />
 
-A Datathon is an event focused on the collection and archiving of 16S rRNA gene amplicon sequencing. 
+A Datathon is an event focused on the collection and archiving of 16S rRNA and ITS gene amplicon sequencing. 
 
 <br />
 
 Its purpose is: 
 <br />
 
-1. Facilitating the proper deposition and archiving of 16S rRNA gene amplicon data and metadata in the National Center for Biotechnology Information (NCBI)'s Sequence Read Archives (SRA)
+1. Facilitating the proper deposition and archiving of 16S rRNA and ITS gene amplicon data and metadata in the National Center for Biotechnology Information (NCBI)'s Sequence Read Archives (SRA)
 
 2. The generation of local microbiome databases for local and global reuse 
 
