@@ -46,7 +46,7 @@ To register with NCBI, follow the next steps:
 <br />
 
 ---
-1. [**Access NCBI's homepage**](https://external.ink?to=https://www.ncbi.nlm.nih.gov/) Click ***Log in***.
+1. [**Access NCBI's homepage**](https://www.ncbi.nlm.nih.gov/) Click ***Log in***.
 <br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/First%20time%20upload%20images/home-login.png">
 <br />
@@ -67,7 +67,7 @@ For accessing the Sequence Read Archive (SRA), follow the next steps:
 <br />
 <br />
 ____
-1. While logged in, [**Access NCBI's homepage**](https://external.ink?to=https://www.ncbi.nlm.nih.gov/).
+1. While logged in, [**Access NCBI's homepage**](https://www.ncbi.nlm.nih.gov/).
 
 <br />
 
@@ -208,7 +208,7 @@ For the **Datathon**, select ***Uploading a file using Excel format*** and use t
 <br />
 <br />
 
-[**MIMARKS.survey.soil.5.0_Dathaton.xlsm**](https://external.ink?to=https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Datathon%20tables/) *This table contains Excel Macros, and they should be manually habilitated. For that, before opening the table, open the file's **Properties**, and in the **General** tab, tick the **Unblock box** at the **Security** section.
+[**MIMARKS.survey.soil.5.0_Dathaton.xlsm**](https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Datathon%20tables/) *This table contains Excel Macros, and they should be manually habilitated. For that, before opening the table, open the file's **Properties**, and in the **General** tab, tick the **Unblock box** at the **Security** section.
 
 <br />
 
@@ -249,7 +249,7 @@ Less often, this Error may arise if you attempt to deposit sequences that have a
 
 **Solution**
 
-If you want to deposit new sequences to previously deposited *BioSamples*, go back to the [General Info tab](#general) and select _Yes_ to the question _Did you already register BioSamples for this data set?_. The SRA Submission Wizard will then skip the BioSample type and attributes steps. [In the SRA metadata step](#metadata), you need to sue the table [**SRA_metadata_Datathon_EN_previous biosamples.xlsm**](https://external.ink?to=https://github.com/MariaAlvBla/NCBI-Tutorial/tree/main/Datathon%20tables/Already%20uploaded%20BioSamples). In this table, the accession codes of the *BioSamples (SAMN#)* should be added to the **biosample_accession** column to link the new sequence files to the pre-existing *Biosamples*.
+If you want to deposit new sequences to previously deposited *BioSamples*, go back to the [General Info tab](#general) and select _Yes_ to the question _Did you already register BioSamples for this data set?_. The SRA Submission Wizard will then skip the BioSample type and attributes steps. [In the SRA metadata step](#metadata), you need to sue the table [**SRA_metadata_Datathon_EN_previous biosamples.xlsm**](https://github.com/MariaAlvBla/NCBI-Tutorial/tree/main/Datathon%20tables/Already%20uploaded%20BioSamples). In this table, the accession codes of the *BioSamples (SAMN#)* should be added to the **biosample_accession** column to link the new sequence files to the pre-existing *Biosamples*.
 *This table contains Excel Macros, and they should be manually habilitated. For that, before opening the table, open the file's **Properties**, and in the **General** tab, tick the **Unblock box** at the **Security** section.
 <br />
 <br />
@@ -287,7 +287,7 @@ For the **Datathon**, select ***Uploading a file using Excel format*** and use t
 <br />
 <br />
 
-[**SRA_metadata_Datathon.xlsm**](https://external.ink?to=https://external.ink?to=https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Datathon%20tables/) *This table contains Excel Macros, and they should be manually habilitated. For that, before opening the table, open the file's **Properties**, and in the **General** tab, tick the **Unblock box** at the **Security** section.
+[**SRA_metadata_Datathon.xlsm**](https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Datathon%20tables/) *This table contains Excel Macros, and they should be manually habilitated. For that, before opening the table, open the file's **Properties**, and in the **General** tab, tick the **Unblock box** at the **Security** section.
 <br />
 
 Please read the instructions included in the spreadsheet carefully before filling in the values. You can only upload the tab-delimited text file version of the spreadsheet **SRA data**. If working in Excel, export that spreadsheet as a tab-delimited file. If this doesn't work, you can try uploading the Excel document after deleting the sheets that are not **SRA data** and saving the file as xslx. 
@@ -314,9 +314,9 @@ If you want to include your data in MiCoDA's database, please send the version o
 >##### Submitting new sequence data vs submitting new metadata to already existing ones <a name="newvs"></a>
 <br />
 
-When submitting new BioSamples, during the [BioSample attributes step](#bioattributes), a specific name for each sample is assigned in the **sample_name** column of the [**MIMARKS.survey.soil.5.0_Dathaton.xlsm**](https://external.ink?to=https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Datathon%20tables/). In the SRA Metadata step, in the [**SRA_metadata_Dathaton.xlsm** spreadsheet](https://external.ink?to=https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Datathon%20tables/), the **sample_name** must match that given to the new BioSample to link the sequence data to the metadata correctly.
+When submitting new BioSamples, during the [BioSample attributes step](#bioattributes), a specific name for each sample is assigned in the **sample_name** column of the [**MIMARKS.survey.soil.5.0_Dathaton.xlsm**](https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Datathon%20tables/). In the SRA Metadata step, in the [**SRA_metadata_Dathaton.xlsm** spreadsheet](https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Datathon%20tables/), the **sample_name** must match that given to the new BioSample to link the sequence data to the metadata correctly.
 
-If, on the other hand, you want to deposit sequences to pre-existing *BioSamples*, [in the SRA metadata step](#metadata), you must use the table [SRA_metadata_Datathon_EN_previous biosamples.xlsm](https://external.ink?to=https://github.com/MariaAlvBla/NCBI-Tutorial/tree/main/Datathon%20tables/Already%20uploaded%20BioSamples). In this table, the accession codes of the *BioSamples (SAMN#)* should be added to the biosample_accession column to link the new sequence files to the pre-existing *BioSamples*, and thus include them in the new *BioProject*.
+If, on the other hand, you want to deposit sequences to pre-existing *BioSamples*, [in the SRA metadata step](#metadata), you must use the table [SRA_metadata_Datathon_EN_previous biosamples.xlsm](https://github.com/MariaAlvBla/NCBI-Tutorial/tree/main/Datathon%20tables/Already%20uploaded%20BioSamples). In this table, the accession codes of the *BioSamples (SAMN#)* should be added to the biosample_accession column to link the new sequence files to the pre-existing *BioSamples*, and thus include them in the new *BioProject*.
 
 *All of these tables contains Excel Macros, and they should be manually habilitated. For that, before opening the table, open the file's **Properties**, and in the **General** tab, tick the **Unblock box** at the **Security** section.
 <br />
@@ -331,7 +331,7 @@ If, on the other hand, you want to deposit sequences to pre-existing *BioSamples
 >#### Step 7. Files <a name="files"></a>
 <br />
 
-In this step, you will upload the files listed in the [**SRA Metadata excel file**](https://external.ink?to=https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Datathon%20tables/). Files can be compressed using gzip or bzip2 and may be submitted in a **tar** archive, but archiving and/or compressing your files is not required. Uploading zip files is not permitted. If you are uploading a tar archive, list each file name within the archive, not the archive's name.
+In this step, you will upload the files listed in the [**SRA Metadata excel file**](to=https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Datathon%20tables/). Files can be compressed using gzip or bzip2 and may be submitted in a **tar** archive, but archiving and/or compressing your files is not required. Uploading zip files is not permitted. If you are uploading a tar archive, list each file name within the archive, not the archive's name.
 
 <br />
 
@@ -420,7 +420,7 @@ To access an unfinished submission, follow the next steps:
 <br />
 
 ---
-1. While logged in, go to [**NCBI's homepage**](https://external.ink?to=https://www.ncbi.nlm.nih.gov/).
+1. While logged in, go to [**NCBI's homepage**](https://www.ncbi.nlm.nih.gov/).
 <br />
 
 ____
@@ -518,7 +518,7 @@ To change certain elements of a submission that was already submitted, follow th
 <br />
 <br />
 ____
-1. While being logged in, go to [**NCBI's homepage**](https://external.ink?to=https://www.ncbi.nlm.nih.gov/).
+1. While being logged in, go to [**NCBI's homepage**](https://www.ncbi.nlm.nih.gov/).
 <br />
 
 ____
@@ -571,12 +571,12 @@ After the **Run** is fully loaded, neither its files can be replaced nor filenam
 
 As we have seen, NCBI supports the inclusion of detailed metadata when uploading data. But downloading large amounts of sequences can be somehow tricky in this portal.
 
-To download all sequence data corresponding to a specific project or accession number, we recommend using the portal from the European Bioinformatics Institute as part of the European Molecular Biology Laboratory [**(EMBL-EBI)**](https://external.ink?to=https://www.ebi.ac.uk/). For this, you would have to follow the next steps:
+To download all sequence data corresponding to a specific project or accession number, we recommend using the portal from the European Bioinformatics Institute as part of the European Molecular Biology Laboratory [**(EMBL-EBI)**](https://www.ebi.ac.uk/). For this, you would have to follow the next steps:
 <br />
 <br />
 
 ____
-1. Access [**EMBL-EBI's homepage**](https://external.ink?to=https://www.ebi.ac.uk/)
+1. Access [**EMBL-EBI's homepage**](=https://www.ebi.ac.uk/)
 <br />
 
 ____
@@ -607,5 +607,5 @@ ____
 >### Downloading data corresponding to several accession numbers<a name="downloadingmore"></a>
 <br />
 
-To download large amounts of SRA data, we recommend you use the [**SRA Toolkit**](https://external.ink?to=https://github.com/ncbi/sra-tools/wiki).
+To download large amounts of SRA data, we recommend you use the [**SRA Toolkit**](https://github.com/ncbi/sra-tools/wiki).
 
