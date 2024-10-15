@@ -180,7 +180,7 @@ Now you can download and open the following custom table:
 <br />
 <br />
 
-[**Already_uploaded_Data_Dataton.xlsm**](https://external.ink?to=https://external.ink?to=https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Datathon%20tables/) *This table contains Excel Macros, and they should be manually habilitated. For that, before opening the table, open the file's **Properties**, and in the **General** tab, tick the **Unblock box** at the **Security** section. 
+[**Already_uploaded_Data_Dataton.xlsm**](https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Datathon%20tables/) *This table contains Excel Macros, and they should be manually habilitated. For that, before opening the table, open the file's **Properties**, and in the **General** tab, tick the **Unblock box** at the **Security** section. 
 
 <br />
 
